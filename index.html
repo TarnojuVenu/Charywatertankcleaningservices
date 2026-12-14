@@ -2,509 +2,730 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Chary Water Tank Cleaning Services | Hyderabad</title>
-
-  <meta name="description" content="Professional overhead water tank and underground sump cleaning services in Hyderabad. Book Chary Water Tank Cleaning Services on WhatsApp. Call 8121612104.">
-
-  <meta name="keywords" content="Water Tank Cleaning Hyderabad, Sintex Tank Cleaning, Sump Cleaning, Overhead Tank Cleaning">
-
-  <meta name="theme-color" content="#064b91">
-
-  <link rel="canonical" href="https://charywatertankcleaningservices.netlify.app/">
-
-  <style>
-    :root {
-      --blue: #0755a5;
-      --navy: #06294e;
-      --aqua: #08bfc2;
-      --yellow: #ffce24;
-      --red: #e53935;
-      --white: #fff;
-      --light: #f0faff;
-      --green: #13b95d;
-      --text: #23374d;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      line-height: 1.7;
-      background: var(--light);
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    img {
-      max-width: 100%;
-    }
-
-    .container {
-      width: 92%;
-      max-width: 1180px;
-      margin: auto;
-    }
-
-    /* HEADER */
-
-    header {
-      background: var(--navy);
-      color: white;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      box-shadow: 0 4px 15px #0002;
-    }
-
-    .header-content {
-      min-height: 80px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 15px;
-    }
-
-    .brand h1 {
-      color: var(--yellow);
-      font-size: 21px;
-      line-height: 1.3;
-    }
-
-    .brand p {
-      font-size: 12px;
-      color: white;
-    }
-
-    nav {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: white;
-      font-weight: bold;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: var(--yellow);
-    }
-
-    /* BUTTONS */
-
-    .btn {
-      display: inline-block;
-      padding: 13px 22px;
-      border-radius: 30px;
-      font-weight: bold;
-      text-align: center;
-      transition: .3s;
-      border: none;
-      cursor: pointer;
-    }
-
-    .btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 7px 18px #0003;
-    }
-
-    .yellow {
-      background: var(--yellow);
-      color: var(--navy);
-    }
-
-    .red {
-      background: var(--red);
-      color: white;
-    }
-
-    .green {
-      background: var(--green);
-      color: white;
-    }
-
-    /* HERO */
-
-    .hero {
-      background: linear-gradient(130deg, #06294e, #087bc9, #08bfc2);
-      color: white;
-      padding: 85px 0;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 40px;
-      align-items: center;
-    }
-
-    .hero h2 {
-      font-size: clamp(35px, 5vw, 55px);
-      line-height: 1.15;
-      margin-bottom: 20px;
-    }
-
-    .hero h2 span {
-      color: var(--yellow);
-    }
-
-    .hero p {
-      font-size: 18px;
-      margin-bottom: 20px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 25px;
-    }
-
-    .hero-image {
-      min-height: 330px;
-      border: 7px solid var(--yellow);
-      border-radius: 25px;
-      background:
-        linear-gradient(#002c5540, #002c5540),
-        url("https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900") center/cover;
-      box-shadow: 0 15px 35px #0004;
-    }
-
-    /* TRUST STRIP */
-
-    .trust-strip {
-      background: var(--yellow);
-      color: var(--navy);
-      padding: 17px 0;
-      text-align: center;
-      font-weight: bold;
-    }
-
-    /* SECTIONS */
-
-    section {
-      padding: 70px 0;
-      scroll-margin-top: 85px;
-    }
-
-    .section-heading {
-      text-align: center;
-      color: var(--blue);
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .section-description {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 35px;
-    }
-
-    /* SERVICES */
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .service-card {
-      background: white;
-      border-radius: 18px;
-      padding: 28px 20px;
-      text-align: center;
-      box-shadow: 0 7px 25px #0755a515;
-      border-bottom: 5px solid var(--aqua);
-      transition: .3s;
-    }
-
-    .service-card:hover {
-      transform: translateY(-7px);
-      border-color: var(--yellow);
-    }
-
-    .service-icon {
-      font-size: 48px;
-      margin-bottom: 10px;
-    }
-
-    .service-card h3 {
-      color: var(--blue);
-      margin-bottom: 10px;
-    }
-
-    /* WHY US */
-
-    .why {
-      background: linear-gradient(120deg, #0755a5, #08bfc2);
-      color: white;
-    }
-
-    .why .section-heading {
-      color: white;
-    }
-
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .why-card {
-      padding: 22px;
-      text-align: center;
-      background: #ffffff20;
-      border: 1px solid #ffffff50;
-      border-radius: 15px;
-    }
-
-    .why-card h3 {
-      color: var(--yellow);
-      margin-bottom: 8px;
-    }
-
-    /* GALLERY */
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .gallery-card {
-      background: white;
-      border-radius: 15px;
-      overflow: hidden;
-      box-shadow: 0 7px 20px #0002;
-    }
-
-    .gallery-card img {
-      display: block;
-      width: 100%;
-      height: 270px;
-      object-fit: cover;
-    }
-
-    .gallery-card h3 {
-      padding: 15px;
-      color: var(--blue);
-      text-align: center;
-    }
-
-    /* BOOKING */
-
-    .booking {
-      background: #e2f7ff;
-    }
-
-    .booking-grid {
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 25px;
-    }
-
-    .booking-form,
-    .contact-card {
-      background: white;
-      padding: 30px;
-      border-radius: 18px;
-      box-shadow: 0 8px 25px #0755a515;
-    }
-
-    .booking-form h3,
-    .contact-card h3 {
-      color: var(--blue);
-      margin-bottom: 20px;
-      font-size: 24px;
-    }
-
-    .booking-form label {
-      display: block;
-      font-weight: bold;
-      margin-bottom: 14px;
-    }
-
-    .booking-form input,
-    .booking-form select,
-    .booking-form textarea {
-      display: block;
-      width: 100%;
-      padding: 13px;
-      margin-top: 6px;
-      border: 1px solid #c5d9e8;
-      border-radius: 8px;
-      font-size: 15px;
-      background: #f9fcff;
-    }
-
-    .booking-form input:focus,
-    .booking-form select:focus,
-    .booking-form textarea:focus {
-      outline: 2px solid var(--aqua);
-    }
-
-    .booking-form button {
-      width: 100%;
-      font-size: 17px;
-    }
-
-    .contact-card {
-      background: linear-gradient(140deg, #0755a5, #08bfc2);
-      color: white;
-    }
-
-    .contact-card h3 {
-      color: var(--yellow);
-    }
-
-    .contact-card p {
-      margin: 15px 0;
-    }
-
-    .contact-card a {
-      color: white;
-      font-weight: bold;
-    }
-
-    /* FOOTER */
-
-    footer {
-      background: var(--navy);
-      color: white;
-      padding: 40px 0 20px;
-      text-align: center;
-    }
-
-    footer h3 {
-      color: var(--yellow);
-      margin-bottom: 10px;
-    }
-
-    footer a {
-      color: white;
-    }
-
-    .copyright {
-      border-top: 1px solid #ffffff30;
-      margin-top: 25px;
-      padding-top: 18px;
-      font-size: 13px;
-    }
-
-    /* FLOATING BUTTONS */
-
-    .floating-buttons {
-      position: fixed;
-      bottom: 18px;
-      right: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      z-index: 2000;
-    }
-
-    .floating-buttons a {
-      width: 55px;
-      height: 55px;
-      border-radius: 50%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: white;
-      font-size: 25px;
-      box-shadow: 0 4px 15px #0004;
-    }
-
-    .float-call {
-      background: var(--red);
-    }
-
-    .float-whatsapp {
-      background: var(--green);
-    }
-
-    /* MOBILE */
-
-    @media(max-width: 768px) {
-      .header-content {
-        flex-direction: column;
-        padding: 15px 0;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 12px;
-      }
-
-      nav a {
-        font-size: 12px;
-      }
-
-      .hero {
-        padding: 50px 0;
-      }
-
-      .hero-grid,
-      .booking-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        text-align: center;
-      }
-
-      .hero-buttons {
-        justify-content: center;
-      }
-
-      .hero-image {
-        min-height: 230px;
-      }
-
-      .services-grid,
-      .why-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .gallery-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media(max-width: 480px) {
-      .services-grid,
-      .why-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero h2 {
-        font-size: 36px;
-      }
-
-      .btn {
-        width: 100%;
-      }
-
-      .section-heading {
-        font-size: 26px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chary Water Tank Cleaning Services | Hyderabad</title>
+
+<meta name="description" content="Professional overhead water tank and underground sump cleaning services in Hyderabad. Book Chary Water Tank Cleaning Services on WhatsApp. Call 8121612104.">
+
+<meta name="keywords" content="Water Tank Cleaning Hyderabad, Sintex Tank Cleaning, Sump Cleaning, Overhead Tank Cleaning">
+
+<meta name="theme-color" content="#06294e">
+
+<link rel="canonical" href="https://charywatertankcleaningservices.netlify.app/">
+
+<style>
+:root {
+  --blue: #0755a5;
+  --navy: #06294e;
+  --aqua: #08bfc2;
+  --yellow: #ffce24;
+  --red: #e53935;
+  --white: #fff;
+  --light: #f0faff;
+  --green: #13b95d;
+  --text: #23374d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--light);
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 92%;
+  max-width: 1180px;
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px #0002;
+}
+
+.header-content {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  font-size: 43px;
+}
+
+.brand h1 {
+  color: var(--yellow);
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: .5px;
+  line-height: 1.25;
+}
+
+.brand p {
+  font-size: 15px;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.brand small {
+  display: block;
+  font-size: 11px;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--yellow);
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-align: center;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px #0003;
+}
+
+.yellow {
+  background: var(--yellow);
+  color: var(--navy);
+}
+
+.red {
+  background: var(--red);
+  color: white;
+}
+
+.green {
+  background: var(--green);
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(130deg, #06294e, #087bc9, #08bfc2);
+  color: white;
+  padding: 85px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero h2 {
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero h2 span {
+  color: var(--yellow);
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.hero-image {
+  min-height: 330px;
+  border: 7px solid var(--yellow);
+  border-radius: 25px;
+  background:
+    linear-gradient(#002c5540, #002c5540),
+    url("https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900") center/cover;
+  box-shadow: 0 15px 35px #0004;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 17px 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 70px 0;
+  scroll-margin-top: 110px;
+}
+
+.section-heading {
+  text-align: center;
+  color: var(--blue);
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 35px;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 18px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 7px 25px #0755a515;
+  border-bottom: 5px solid var(--aqua);
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--yellow);
+}
+
+.service-icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.service-card h3 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+/* WHY US */
+
+.why {
+  background: linear-gradient(120deg, #0755a5, #08bfc2);
+  color: white;
+}
+
+.why .section-heading {
+  color: white;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.why-card {
+  padding: 22px;
+  text-align: center;
+  background: #ffffff20;
+  border: 1px solid #ffffff50;
+  border-radius: 15px;
+}
+
+.why-card h3 {
+  color: var(--yellow);
+  margin-bottom: 8px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 7px 20px #0002;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.gallery-card h3 {
+  padding: 15px;
+  color: var(--blue);
+  text-align: center;
+}
+
+/* CLEANING PROCESS */
+
+.cleaning-process {
+  background: linear-gradient(135deg, #e8faff, #fff6d8);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.process-card {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  padding: 25px 17px;
+  text-align: center;
+  border-bottom: 5px solid var(--aqua);
+  box-shadow: 0 7px 20px #0755a515;
+  transition: .3s;
+}
+
+.process-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--yellow);
+}
+
+.process-number {
+  position: absolute;
+  right: 13px;
+  top: 8px;
+  font-size: 21px;
+  color: var(--blue);
+  font-weight: bold;
+}
+
+.process-icon {
+  font-size: 40px;
+  margin: 12px 0;
+}
+
+.process-card h3 {
+  color: var(--blue);
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.process-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.process-note {
+  text-align: center;
+  margin-top: 35px;
+  color: var(--navy);
+}
+
+/* BOOKING */
+
+.booking {
+  background: #e2f7ff;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.booking-form,
+.contact-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px #0755a515;
+  min-width: 0;
+}
+
+.booking-form h3,
+.contact-card h3 {
+  color: var(--blue);
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.booking-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  border: 1px solid #c5d9e8;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #f9fcff;
+  color: var(--text);
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: 2px solid var(--aqua);
+}
+
+.tank-entry {
+  background: #f0faff;
+  border: 1px solid #a8dce9;
+  border-radius: 12px;
+  padding: 17px;
+  margin: 15px 0;
+}
+
+.tank-entry h4 {
+  color: var(--blue);
+  margin-bottom: 13px;
+  font-size: 18px;
+}
+
+.tank-entry .remove-tank {
+  background: #ffe5e5;
+  color: #b71c1c;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.add-tank-btn {
+  background: var(--yellow);
+  color: var(--navy);
+  border: none;
+  border-radius: 9px;
+  padding: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* LOCATION */
+
+.location-box {
+  background: #f0faff;
+  border: 1px solid #b7e5ef;
+  border-radius: 12px;
+  padding: 17px;
+  margin: 20px 0;
+}
+
+.location-box h4 {
+  color: var(--blue);
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.location-box p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.location-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 7px 0;
+}
+
+.gps-btn {
+  background: #13a653;
+}
+
+.maps-btn {
+  background: #2475c5;
+}
+
+.location-status {
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  color: #31516a;
+}
+
+.map-preview {
+  display: none;
+  color: var(--blue);
+  font-weight: bold;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.submit-booking {
+  width: 100%;
+  background: var(--green);
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 9px;
+  font-weight: bold;
+  font-size: 17px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.submit-booking:hover {
+  background: #079848;
+}
+
+.booking-note {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 12px;
+  color: #555;
+}
+
+/* CONTACT */
+
+.contact-card {
+  background: linear-gradient(140deg, #0755a5, #08bfc2);
+  color: white;
+}
+
+.contact-card h3 {
+  color: var(--yellow);
+}
+
+.contact-card p {
+  margin: 15px 0;
+}
+
+.contact-card a {
+  color: white;
+  font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 40px 0 20px;
+  text-align: center;
+}
+
+footer h3 {
+  color: var(--yellow);
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: white;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff30;
+  margin-top: 25px;
+  padding-top: 18px;
+  font-size: 13px;
+}
+
+/* FLOATING BUTTONS */
+
+.floating-buttons {
+  position: fixed;
+  bottom: 18px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2000;
+}
+
+.floating-buttons a {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  box-shadow: 0 4px 15px #0004;
+}
+
+.float-call {
+  background: var(--red);
+  font-size: 25px;
+}
+
+.float-whatsapp {
+  background: #25D366;
+}
+
+.float-whatsapp svg {
+  width: 34px;
+  height: 34px;
+  fill: white;
+  display: block;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+
+  .header-content {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .brand {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero-grid,
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    min-height: 250px;
+  }
+
+  .services-grid,
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 480px) {
+
+  .brand h1 {
+    font-size: 24px;
+  }
+
+  .brand p {
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .brand-icon {
+    font-size: 34px;
+  }
+
+  .services-grid,
+  .why-grid,
+  .gallery-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 36px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .section-heading {
+    font-size: 26px;
+  }
+
+  .booking-form,
+  .contact-card {
+    padding: 20px;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -513,10 +734,14 @@
 
 <header>
   <div class="container header-content">
+
     <div class="brand">
+      <div class="brand-icon">💧</div>
+
       <div>
-        <h1>CHARY WATER TANK CLEANING</h1>
-        <p>Clean Tanks, Healthy Tomorrows</p>
+        <h1>CHARY WATER TANK</h1>
+        <p>CLEANING SERVICES</p>
+        <small>Clean Tanks, Healthy Tomorrows</small>
       </div>
     </div>
 
@@ -524,15 +749,17 @@
       <a href="#home">Home</a>
       <a href="#services">Services</a>
       <a href="#gallery">Gallery</a>
+      <a href="#cleaning-process">Process</a>
       <a href="#booking">Booking</a>
       <a href="#contact">Contact</a>
     </nav>
+
   </div>
 </header>
 
-<!-- HERO -->
-
 <main>
+
+<!-- HERO -->
 
 <section class="hero" id="home">
   <div class="container hero-grid">
@@ -549,14 +776,13 @@
       </p>
 
       <p>
-        Keep your family and workplace supplied with
-        cleaner water through regular tank maintenance.
+        Keep your water storage tanks clean with our
+        systematic professional cleaning process.
       </p>
 
       <div class="hero-buttons">
-        <a class="btn yellow"
-           href="https://wa.me/918121612104?text=Hello%2C%20I%20need%20water%20tank%20cleaning%20service.">
-          Book on WhatsApp
+        <a class="btn yellow" href="#booking">
+          Book Cleaning Service
         </a>
 
         <a class="btn red" href="tel:8121612104">
@@ -565,8 +791,9 @@
       </div>
     </div>
 
-    <div class="hero-image" role="img"
-         aria-label="Clean modern bathroom and water facility">
+    <div class="hero-image"
+         role="img"
+         aria-label="Water cleaning service">
     </div>
 
   </div>
@@ -649,8 +876,8 @@
       </div>
 
       <div class="why-card">
-        <h3>Experienced Service</h3>
-        <p>Careful cleaning of overhead tanks and underground sumps.</p>
+        <h3>Systematic Process</h3>
+        <p>Eight organized cleaning stages.</p>
       </div>
 
       <div class="why-card">
@@ -685,9 +912,8 @@
     <h2 class="section-heading">Our Cleaning Gallery</h2>
 
     <p class="section-description">
-      Examples of water storage and cleaning environments.
-      Replace these sample images with your actual before-and-after
-      cleaning photographs.
+      Replace these sample images with your actual
+      before-and-after cleaning photographs.
     </p>
 
     <div class="gallery-grid">
@@ -695,7 +921,7 @@
       <div class="gallery-card">
         <img
           src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900"
-          alt="Water storage and cleaning environment"
+          alt="Water cleaning environment"
           loading="lazy">
         <h3>Water Storage Area</h3>
       </div>
@@ -703,7 +929,7 @@
       <div class="gallery-card">
         <img
           src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
-          alt="Clean modern residential interior"
+          alt="Residential interior"
           loading="lazy">
         <h3>Clean Residential Environment</h3>
       </div>
@@ -712,67 +938,151 @@
   </div>
 </section>
 
+<!-- 8 STEP CLEANING PROCESS -->
+
+<section class="cleaning-process" id="cleaning-process">
+
+  <div class="container">
+
+    <h2 class="section-heading">
+      Our 8-Step Tank Cleaning Process
+    </h2>
+
+    <p class="section-description">
+      We follow a systematic cleaning process to remove
+      accumulated dirt, mud, algae and stains, helping maintain
+      clean and hygienic water storage tanks.
+    </p>
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <div class="process-number">01</div>
+        <div class="process-icon">💧</div>
+        <h3>Water Dewatering</h3>
+        <p>Removal of stored water before starting the cleaning process.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">02</div>
+        <div class="process-icon">🧹</div>
+        <h3>Sludge and Mud Removal</h3>
+        <p>Removal of accumulated mud, sludge and settled dirt.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">03</div>
+        <div class="process-icon">🧴</div>
+        <h3>Chemical Application</h3>
+        <p>Application of suitable cleaning chemicals as required.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">04</div>
+        <div class="process-icon">🚿</div>
+        <h3>High-Pressure Jet Cleaning</h3>
+        <p>Powerful water jet cleaning to remove stubborn dirt and deposits.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">05</div>
+        <div class="process-icon">🧽</div>
+        <h3>Scrubbing and Stain Removal</h3>
+        <p>Scrubbing tank surfaces to remove stains and attached deposits.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">06</div>
+        <div class="process-icon">🪣</div>
+        <h3>Dirty Water Removal</h3>
+        <p>Removal of dirty water and remaining cleaning waste.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">07</div>
+        <div class="process-icon">💦</div>
+        <h3>Fresh-Water Rinsing</h3>
+        <p>Thorough rinsing with fresh water to remove cleaning residue.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">08</div>
+        <div class="process-icon">⚙️</div>
+        <h3>Final Vacuum Cleaning</h3>
+        <p>Industrial vacuum cleaner removes remaining water droplets and fine dirt particles.</p>
+      </div>
+
+    </div>
+
+    <div class="process-note">
+      <h3>Clean Tanks, Healthy Tomorrows!</h3>
+      <p>Professional Overhead Tank and Underground Sump Cleaning.</p>
+    </div>
+
+  </div>
+</section>
+
 <!-- BOOKING -->
 
 <section class="booking" id="booking">
+
   <div class="container">
 
     <h2 class="section-heading">Book Your Cleaning Service</h2>
 
     <p class="section-description">
-      Enter your details. Your booking request will open in WhatsApp.
+      Add multiple tanks and sumps with different capacities
+      and quantities in one booking.
     </p>
 
     <div class="booking-grid">
 
       <form class="booking-form" id="bookingForm">
 
-        <h3>Quick Booking</h3>
+        <h3>Customer Booking Details</h3>
+
+        <h4 style="color:#0755a5;margin-bottom:12px">
+          Tank / Sump Information
+        </h4>
+
+        <div id="tankItems"></div>
+
+        <button type="button"
+                class="add-tank-btn"
+                onclick="addTank()">
+          + Add Another Tank / Sump
+        </button>
+
+        <hr style="margin:22px 0;border:0;border-top:1px solid #ddd">
+
+        <h4 style="color:#0755a5;margin-bottom:15px">
+          Customer Information
+        </h4>
 
         <label>
-          Customer Name
-          <input type="text" id="customerName"
-                 placeholder="Enter your name" required>
+          Customer Name *
+          <input type="text"
+                 id="customerName"
+                 placeholder="Enter your name"
+                 required>
         </label>
 
         <label>
-          Mobile Number
-          <input type="tel" id="customerPhone"
-                 placeholder="Enter mobile number"
-                 pattern="[0-9]{10}" maxlength="10" required>
+          Mobile Number *
+          <input type="tel"
+                 id="customerPhone"
+                 placeholder="Enter 10-digit mobile number"
+                 pattern="[6-9][0-9]{9}"
+                 maxlength="10"
+                 inputmode="numeric"
+                 required>
         </label>
 
         <label>
-          Service Required
-          <select id="serviceType" required>
-            <option value="">Select service</option>
-            <option>Overhead Water Tank Cleaning</option>
-            <option>Underground Sump Cleaning</option>
-            <option>Sintex Tank Cleaning</option>
-            <option>Apartment Tank Cleaning</option>
-            <option>Commercial Tank Cleaning</option>
-          </select>
-        </label>
-
-        <label>
-          Tank Capacity
-          <select id="capacity">
-            <option value="Not specified">Select capacity</option>
-            <option>500 Litres</option>
-            <option>1000 Litres</option>
-            <option>1500 Litres</option>
-            <option>2000 Litres</option>
-            <option>3000 Litres</option>
-            <option>5000 Litres</option>
-            <option>10000 Litres</option>
-            <option>Other / Multiple Tanks</option>
-          </select>
-        </label>
-
-        <label>
-          Service Address
-          <textarea id="address" rows="3"
-                    placeholder="Enter your location"
+          Service Address *
+          <textarea id="address"
+                    rows="3"
+                    placeholder="Enter complete service address"
                     required></textarea>
         </label>
 
@@ -781,11 +1091,63 @@
           <input type="date" id="serviceDate">
         </label>
 
-        <button type="submit" class="btn green">
+        <hr style="margin:22px 0;border:0;border-top:1px solid #ddd">
+
+        <div class="location-box">
+
+          <h4>📍 Share Your Service Location</h4>
+
+          <p>
+            Use your current location or select the actual
+            property location on Google Maps.
+          </p>
+
+          <button type="button"
+                  class="location-btn gps-btn"
+                  onclick="fetchCustomerLocation()">
+            📍 Use My Current Location
+          </button>
+
+          <button type="button"
+                  class="location-btn maps-btn"
+                  onclick="openGoogleMaps()">
+            🗺️ Select / Modify Location on Google Maps
+          </button>
+
+          <p id="locationStatus" class="location-status">
+            No location selected yet.
+          </p>
+
+          <label>
+            Paste Google Maps Sharing Link
+
+            <input type="url"
+                   id="mapLink"
+                   placeholder="Paste Google Maps link here"
+                   oninput="manualMapLink()">
+          </label>
+
+          <a id="mapPreview"
+             class="map-preview"
+             href="#"
+             target="_blank"
+             rel="noopener noreferrer">
+            View Selected Location on Google Maps
+          </a>
+
+        </div>
+
+        <button type="submit" class="submit-booking">
           Send Booking on WhatsApp
         </button>
 
+        <p class="booking-note">
+          Your booking details will be sent to 8121612104.
+        </p>
+
       </form>
+
+      <!-- CONTACT CARD -->
 
       <div class="contact-card" id="contact">
 
@@ -848,14 +1210,14 @@
     <p>Clean Tanks, Healthy Tomorrows</p>
 
     <div class="copyright">
-      © <span id="year"></span> Chary Water Tank Cleaning Services.
-      All Rights Reserved.
+      © <span id="year"></span>
+      Chary Water Tank Cleaning Services. All Rights Reserved.
     </div>
 
   </div>
 </footer>
 
-<!-- FLOATING CONTACT BUTTONS -->
+<!-- FLOATING CALL AND WHATSAPP BUTTONS -->
 
 <div class="floating-buttons">
 
@@ -866,66 +1228,405 @@
   </a>
 
   <a class="float-whatsapp"
-     href="https://wa.me/918121612104?text=Hello%2C%20I%20need%20tank%20cleaning%20service."
+     href="https://wa.me/918121612104"
      target="_blank"
      rel="noopener noreferrer"
      aria-label="WhatsApp Chary Water Tank Cleaning Services">
-    ◉
+
+    <!-- WHATSAPP LOGO -->
+
+    <svg viewBox="0 0 32 32"
+         width="34"
+         height="34"
+         fill="white"
+         aria-hidden="true">
+
+      <path d="M16 .5C7.45.5.5 7.42.5 15.96c0 2.73.72 5.4 2.08 7.76L.5 31.5l8.01-2.1a15.5 15.5 0 0 0 7.48 1.91h.01c8.54 0 15.48-6.94 15.5-15.47A15.4 15.4 0 0 0 16 .5zm0 28.2h-.01c-2.3 0-4.56-.62-6.53-1.79l-.47-.28-4.75 1.24 1.27-4.63-.31-.48a12.8 12.8 0 0 1-1.97-6.8C3.24 8.9 8.97 3.17 16 3.17c3.4 0 6.6 1.33 9 3.73a12.65 12.65 0 0 1 3.72 9.02c-.01 7.02-5.72 12.75-12.73 12.78zm7-9.56c-.38-.19-2.24-1.1-2.59-1.23-.35-.13-.6-.19-.85.19-.25.38-.98 1.23-1.2 1.48-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.04-1.88-1.12-.99-1.88-2.22-2.1-2.6-.22-.38-.02-.58.17-.77.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.09-.19-.85-2.05-1.16-2.81-.3-.73-.62-.63-.85-.64h-.73c-.25 0-.66.09-1.01.47-.35.38-1.32 1.29-1.32 3.14 0 1.86 1.35 3.65 1.54 3.9.19.25 2.65 4.05 6.43 5.68.9.39 1.6.62 2.15.79.9.29 1.72.25 2.37.15.72-.11 2.24-.91 2.56-1.79.32-.88.32-1.63.22-1.79-.09-.16-.34-.25-.72-.44z"/>
+
+    </svg>
+
   </a>
 
 </div>
 
+<!-- JAVASCRIPT -->
+
 <script>
-  // Automatic copyright year
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
 
-  // WhatsApp booking form
-  document.getElementById("bookingForm")
-    .addEventListener("submit", function(event) {
+/* COPYRIGHT YEAR */
 
-      event.preventDefault();
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 
-      const name =
-        document.getElementById("customerName").value.trim();
 
-      const phone =
-        document.getElementById("customerPhone").value.trim();
+/* MULTIPLE TANKS AND SUMPS */
 
-      const service =
-        document.getElementById("serviceType").value;
+let tankCount = 0;
 
-      const capacity =
-        document.getElementById("capacity").value;
+function addTank() {
 
-      const address =
-        document.getElementById("address").value.trim();
+  tankCount++;
 
-      const date =
-        document.getElementById("serviceDate").value ||
-        "Not specified";
+  const div = document.createElement("div");
+  div.className = "tank-entry";
 
-      if (!/^[0-9]{10}$/.test(phone)) {
-        alert("Please enter a valid 10-digit mobile number.");
+  div.innerHTML = `
+    <h4>Tank / Sump ${tankCount}</h4>
+
+    <label>
+      Tank Type
+
+      <select class="tank-type">
+        <option value="Overhead Water Tank">
+          Overhead Water Tank
+        </option>
+
+        <option value="Underground Sump">
+          Underground Sump
+        </option>
+      </select>
+    </label>
+
+    <label>
+      Tank Capacity
+
+      <select class="tank-capacity">
+        <option value="500 Litres">500 Litres</option>
+        <option value="750 Litres">750 Litres</option>
+        <option value="1000 Litres">1000 Litres</option>
+        <option value="1500 Litres">1500 Litres</option>
+        <option value="2000 Litres">2000 Litres</option>
+        <option value="3000 Litres">3000 Litres</option>
+        <option value="5000 Litres">5000 Litres</option>
+        <option value="10000 Litres">10000 Litres</option>
+        <option value="15000 Litres">15000 Litres</option>
+        <option value="20000 Litres">20000 Litres</option>
+        <option value="Other / Custom">Other / Custom</option>
+      </select>
+
+      <input class="custom-capacity"
+             type="number"
+             min="1"
+             step="1"
+             placeholder="Enter custom capacity in litres"
+             style="display:none">
+    </label>
+
+    <label>
+      Quantity
+
+      <input class="tank-quantity"
+             type="number"
+             min="1"
+             step="1"
+             value="1"
+             required>
+    </label>
+
+    <button type="button"
+            class="remove-tank"
+            onclick="this.parentElement.remove()">
+      Remove This Tank / Sump
+    </button>
+  `;
+
+  const capacity =
+    div.querySelector(".tank-capacity");
+
+  const custom =
+    div.querySelector(".custom-capacity");
+
+  capacity.addEventListener("change", function() {
+
+    if (this.value === "Other / Custom") {
+      custom.style.display = "block";
+      custom.required = true;
+    } else {
+      custom.style.display = "none";
+      custom.required = false;
+      custom.value = "";
+    }
+
+  });
+
+  document.getElementById("tankItems")
+    .appendChild(div);
+
+}
+
+
+/* GPS LOCATION */
+
+function fetchCustomerLocation() {
+
+  const status =
+    document.getElementById("locationStatus");
+
+  if (!navigator.geolocation) {
+
+    status.textContent =
+      "GPS is not supported by your browser.";
+
+    return;
+  }
+
+  status.textContent =
+    "Fetching your current location...";
+
+  navigator.geolocation.getCurrentPosition(
+
+    function(position) {
+
+      const lat = position.coords.latitude;
+      const lng = position.coords.longitude;
+
+      const location =
+        "https://www.google.com/maps?q=" +
+        lat + "," + lng;
+
+      document.getElementById("mapLink").value =
+        location;
+
+      updateMapPreview();
+
+      status.textContent =
+        "✓ Your current GPS location has been captured successfully.";
+
+    },
+
+    function(error) {
+
+      status.textContent =
+        "Unable to fetch GPS location. Allow location permission or select your location on Google Maps.";
+
+    },
+
+    {
+      enableHighAccuracy: true,
+      timeout: 20000,
+      maximumAge: 0
+    }
+
+  );
+
+}
+
+
+/* OPEN GOOGLE MAPS */
+
+function openGoogleMaps() {
+
+  window.open(
+    "https://www.google.com/maps",
+    "_blank"
+  );
+
+  document.getElementById("locationStatus").textContent =
+    "Select the correct property location on Google Maps. Copy its sharing link and paste it below.";
+
+}
+
+
+/* GOOGLE MAPS LINK VALIDATION */
+
+function isValidMapLink(link) {
+
+  try {
+
+    const url = new URL(link);
+    const host = url.hostname.toLowerCase();
+
+    return url.protocol === "https:" &&
+      [
+        "google.com",
+        "www.google.com",
+        "maps.google.com",
+        "maps.app.goo.gl",
+        "goo.gl"
+      ].includes(host);
+
+  } catch {
+
+    return false;
+
+  }
+
+}
+
+
+/* MANUAL MAP LOCATION */
+
+function manualMapLink() {
+
+  updateMapPreview();
+
+}
+
+
+/* MAP PREVIEW */
+
+function updateMapPreview() {
+
+  const link =
+    document.getElementById("mapLink")
+      .value.trim();
+
+  const preview =
+    document.getElementById("mapPreview");
+
+  if (isValidMapLink(link)) {
+
+    preview.href = link;
+    preview.style.display = "inline-block";
+
+  } else {
+
+    preview.style.display = "none";
+
+  }
+
+}
+
+
+/* WHATSAPP BOOKING */
+
+document.getElementById("bookingForm")
+  .addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name =
+      document.getElementById("customerName")
+        .value.trim();
+
+    const phone =
+      document.getElementById("customerPhone")
+        .value.trim();
+
+    const address =
+      document.getElementById("address")
+        .value.trim();
+
+    const date =
+      document.getElementById("serviceDate")
+        .value || "Not specified";
+
+    const mapLink =
+      document.getElementById("mapLink")
+        .value.trim();
+
+    const entries =
+      [...document.querySelectorAll(".tank-entry")];
+
+    if (!name || !phone || !address || entries.length === 0) {
+
+      alert("Please fill all customer details and add at least one tank.");
+
+      return;
+    }
+
+    if (!/^[6-9][0-9]{9}$/.test(phone)) {
+
+      alert("Please enter a valid 10-digit mobile number.");
+
+      return;
+    }
+
+    if (mapLink && !isValidMapLink(mapLink)) {
+
+      alert("Please enter a valid Google Maps sharing link.");
+
+      return;
+    }
+
+    let message =
+      "NEW TANK CLEANING BOOKING\n\n";
+
+    message +=
+      "Customer Name: " + name + "\n";
+
+    message +=
+      "Mobile Number: " + phone + "\n";
+
+    message +=
+      "Service Address: " + address + "\n";
+
+    message +=
+      "Preferred Service Date: " + date + "\n";
+
+    message +=
+      "\nTANK / SUMP DETAILS:\n";
+
+    for (let i = 0; i < entries.length; i++) {
+
+      const entry = entries[i];
+
+      const type =
+        entry.querySelector(".tank-type").value;
+
+      const selected =
+        entry.querySelector(".tank-capacity").value;
+
+      const custom =
+        entry.querySelector(".custom-capacity").value;
+
+      const quantity =
+        Number(entry.querySelector(".tank-quantity").value);
+
+      if (!Number.isInteger(quantity) || quantity < 1) {
+
+        alert("Enter a valid quantity for item " + (i + 1));
+
         return;
       }
 
-      const message =
-        "Hello Chary Water Tank Cleaning Services!\n\n" +
-        "I would like to book a cleaning service.\n\n" +
-        "Customer Name: " + name + "\n" +
-        "Customer Phone: " + phone + "\n" +
-        "Service: " + service + "\n" +
-        "Tank Capacity: " + capacity + "\n" +
-        "Address: " + address + "\n" +
-        "Preferred Date: " + date;
+      if (selected === "Other / Custom" &&
+          (!custom ||
+           !Number.isInteger(Number(custom)) ||
+           Number(custom) <= 0)) {
 
-      const whatsappURL =
-        "https://wa.me/918121612104?text=" +
-        encodeURIComponent(message);
+        alert("Enter a valid custom capacity for item " + (i + 1));
 
-      window.open(whatsappURL, "_blank");
-    });
+        return;
+      }
+
+      const capacity =
+        selected === "Other / Custom"
+          ? custom + " Litres"
+          : selected;
+
+      message +=
+        "\n" + (i + 1) + ". " + type +
+        "\nCapacity: " + capacity +
+        "\nQuantity: " + quantity + "\n";
+
+    }
+
+    message +=
+      "\nGOOGLE MAPS SERVICE LOCATION:\n";
+
+    message +=
+      mapLink || "Customer has not shared location";
+
+    message +=
+      "\n\nPlease confirm this booking.";
+
+    message +=
+      "\n\nChary Water Tank Cleaning Services";
+
+    const whatsappURL =
+      "https://wa.me/918121612104?text=" +
+      encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+
+  });
+
+
+/* ADD FIRST TANK AUTOMATICALLY */
+
+addTank();
+
 </script>
 
 </body>
